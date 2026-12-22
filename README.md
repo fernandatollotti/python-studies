@@ -1,0 +1,1 @@
+Repositório dedicado à minha jornada de aprendizado em Python, abrangendo fundamentos de programação, algoritmos, estruturas de dados, análise de dados e projetos práticos, como parte da minha trajetória rumo à Engenharia de IA.
